@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HealthyBox — Calgary Tiffin Service (WIP)</title>
+    <meta name="description" content="HealthyBox: fresh, balanced tiffin meals delivered in Calgary. Work-in-progress landing site." />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root{
+            --accent:#2a9d8f;
+            --dark:#0f1720;
+            --muted:#6b7280;
+            --card:#ffffff;
+            --bg:#f7fafc;
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+        }
+        *{box-sizing:border-box}
+        body{margin:0;background:var(--bg);color:var(--dark);line-height:1.4}
+        header{background:#fff;border-bottom:1px solid #e6e9ee;padding:14px 20px;position:sticky;top:0;z-index:10}
+        .nav{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+        .brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--dark);text-decoration:none}
+        .brand svg{width:36px;height:36px}
+        nav ul{display:flex;gap:14px;list-style:none;margin:0;padding:0}
+        nav a{color:var(--muted);text-decoration:none;padding:8px;border-radius:8px;font-weight:600}
+        nav a.cta{background:var(--accent);color:#fff;padding:8px 12px}
+        .container{max-width:1100px;margin:28px auto;padding:0 20px}
+        .hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center}
+        .hero-card{background:linear-gradient(180deg,#fff,#fcfffd);padding:28px;border-radius:12px;box-shadow:0 6px 18px rgba(8,15,24,0.06)}
+        .hero h1{margin:0;font-size:clamp(22px,4vw,34px)}
+        .hero p{color:var(--muted);margin:10px 0 18px}
+        .actions{display:flex;gap:12px;flex-wrap:wrap}
+        button, .button{background:var(--accent);color:#fff;border:0;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer}
+        .secondary{background:#fff;color:var(--dark);border:1px solid #e6e9ee}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+        .card{background:var(--card);padding:16px;border-radius:10px;border:1px solid #eef2f6}
+        .card h3{margin:6px 0 10px}
+        .muted{color:var(--muted);font-size:0.95rem}
+        .menu-item{display:flex;gap:12px;align-items:center}
+        .thumb{width:72px;height:72px;border-radius:8px;background:linear-gradient(135deg,#e6f7f3,#daf1ee);display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:700}
+        footer{margin-top:36px;padding:26px 20px;background:#fff;border-top:1px solid #e6e9ee}
+        .footer-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:16px}
+        .badge{display:inline-block;background:#fff3cd;color:#856404;padding:6px 10px;border-radius:999px;font-weight:600;border:1px solid #ffeeba}
+        .subscribe-form{display:flex;gap:8px;margin-top:10px}
+        input[type="email"]{padding:10px;border-radius:10px;border:1px solid #e6e9ee;flex:1}
+        .wip-note{display:inline-block;background:#fff;color:#1f2937;border:1px dashed #d1d5db;padding:6px 10px;border-radius:999px;font-weight:600}
+        @media(min-width:760px){
+            .hero{grid-template-columns:1fr 420px}
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav" role="navigation" aria-label="Main navigation">
+            <a class="brand" href="/">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="24" height="24" rx="6" fill="#2a9d8f"/>
+                    <path d="M7 12c1-2 5-4 8-2-3 0-4 3-8 4z" fill="white" opacity="0.96"/>
+                </svg>
+                HealthyBox
+            </a>
+
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#subscribe" class="cta">Subscribe</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <section aria-hidden="true" style="width:100%;background:url('healthybox-hero.png') center/cover no-repeat;min-height:40vh;height:700px;display:block;">
+        <!-- Decorative full-bleed background image -->
+    </section>
+    
+
+    <main class="container">
+        <section class="hero-card hero" aria-labelledby="hero-heading">
+            <div>
+                <span class="badge">Work in progress</span>
+                <h1 id="hero-heading">HealthyBox — Fresh Tiffin Meals in Calgary</h1>
+                <p>Balanced, homemade-inspired meals delivered to your doorstep in Calgary. Weekly plans, customizable portions, locally sourced ingredients.</p>
+                <div class="actions">
+                    <button id="orderBtn">Order Now (WIP)</button>
+                    <button class="secondary" id="learnBtn">Learn More</button>
+                </div>
+
+                <div class="card" style="margin-top:18px">
+                    <strong>How it works</strong>
+                    <div class="grid" style="margin-top:12px">
+                        <div class="card">
+                            <h3>Choose a Plan</h3>
+                            <p class="muted">Weekly tiffin plans for busy people.</p>
+                        </div>
+                        <div class="card">
+                            <h3>Fresh Ingredients</h3>
+                            <p class="muted">Seasonal & local produce from Calgary suppliers.</p>
+                        </div>
+                        <div class="card">
+                            <h3>Delivered Weekly</h3>
+                            <p class="muted">Reliable doorstep delivery across Calgary.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="card" aria-label="Quick facts">
+                <h3>Quick facts</h3>
+                <p class="muted">Operating: Calgary only (for now)</p>
+                <p class="muted">Diet options: Classic, Vegetarian, Low-carb, Vegan</p>
+                <p class="muted">Delivery days: Mon–Fri (scheduled)</p>
+                <div style="margin-top:12px">
+                    <span class="wip-note">Site: WIP</span>
+                </div>
+            </aside>
+        </section>
+
+        <section id="about" style="margin-top:26px">
+            <div class="card">
+                <h2>About HealthyBox</h2>
+                <p class="muted">HealthyBox is a community-focused tiffin service delivering nutritious, chef-inspired meals across Calgary. We focus on portion control, flavor, and convenience for busy professionals and families.</p>
+            </div>
+        </section>
+
+
+        <section id="subscribe" style="margin-top:22px">
+            <div class="card">
+                <h2>Get updates & early access</h2>
+                <p class="muted">Sign up to be notified when ordering opens and for Calgary-only promotions.</p>
+                <form id="subscribeForm" class="subscribe-form" onsubmit="return false;">
+                    <input type="email" id="email" placeholder="you@domain.com" aria-label="Email" required>
+                    <button type="submit" id="subscribeBtn">Notify Me</button>
+                </form>
+                <p id="subscribeMsg" class="muted" style="margin-top:10px"></p>
+            </div>
+        </section>
+
+        <section id="contact" style="margin-top:22px">
+            <div class="card">
+                <h2>Contact</h2>
+                <p class="muted">Operating in Calgary. For partnerships & vendor inquiries: <a href="mailto:hello@healthybox.ca">hello@healthybox.ca</a></p>
+                <p class="muted">Phone: (403) 555-0123 (placeholder)</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div>
+                <strong>HealthyBox</strong>
+                <div class="muted">Calgary • Fresh • Local</div>
+            </div>
+            <div style="text-align:right">
+                <div class="muted">© <span id="year"></span> HealthyBox</div>
+                <div style="margin-top:8px"><small class="muted">Website: Work in progress</small></div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Small client behavior for WIP site
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        document.getElementById('orderBtn').addEventListener('click', function(){
+            alert('Ordering is coming soon — site is a work in progress. Please subscribe for updates.');
+        });
+
+        document.getElementById('learnBtn').addEventListener('click', function(){
+            document.querySelector('#about').scrollIntoView({behavior:'smooth'});
+        });
+
+        document.getElementById('subscribeForm').addEventListener('submit', function(e){
+            e.preventDefault();
+            var email = document.getElementById('email').value.trim();
+            var msgEl = document.getElementById('subscribeMsg');
+            if(!email || !/.+@.+\..+/.test(email)){
+                msgEl.textContent = 'Please enter a valid email address.';
+                return;
+            }
+            // Placeholder behavior: store in localStorage for demo purposes
+            var list = JSON.parse(localStorage.getItem('hb_subs') || '[]');
+            if(list.includes(email)){
+                msgEl.textContent = 'You are already on the list — thank you!';
+            } else {
+                list.push(email);
+                localStorage.setItem('hb_subs', JSON.stringify(list));
+                msgEl.textContent = 'Thanks! We will notify you when ordering opens.';
+                document.getElementById('email').value = '';
+            }
+        });
+    </script>
+</body>
+</html>
